@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>História da Arte</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <style>
+    /* Reset Básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background-image: url(papeisdeparede.jpg);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Cabeçalho */
+    header {
+      background: #74244c;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    /* Menu de Navegação */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #333;
+      padding: 10px 20px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav ul li {
+      position: relative;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Dropdown Menu */
+    nav ul li ul {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: #444;
+      list-style: none;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    nav ul li:hover ul {
+      display: block;
+    }
+
+    nav ul li ul li a {
+      padding: 8px 10px;
+    }
+
+    /* Menu Toggle (Responsivo) */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      width: 30px;
+      height: 3px;
+      background: white;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        background: #444;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        padding: 10px 0;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+    }
+
+    /* Conteúdo Principal */
+    main {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 20px;
+      background: rgb(207,152,152);
+      border-radius: 8px;
+      box-shadow: 0px 4px 8px rgb(83, 50, 50);
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    section img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    /* Rodapé */
+    footer {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-top: 3px solid #74244c;
+    }
+
+    footer a {
+      color: #00aaff;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .social-icons {
+      margin-top: 10px;
+    }
+
+    .social-icons a {
+      color: white;
+      margin: 0 10px;
+      font-size: 1.5rem;
+    }
+
+    .social-icons a:hover {
+      color: #00aaff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>História da Arte</h1>
+  </header>
+
+  <nav>
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="menu">
+      <li><a href="Arte&Cia.html"><i class="bi bi-house-heart"></i> Home</a></li>
+      <li><a href="Desenhosfeitos.html"><i class="bi bi-hdd-stack"></i> Desenhos</a></li>
+      <li>
+        <a href="#">História da Arte <i class="bi bi-hdd-stack"></i></a>
+        <ul>
+          <li><a href="pre-historia.html"><i class="bi bi-hdd-stack"></i> Pré-História</a></li>
+          <li><a href="renascimento.html"><i class="bi bi-hdd-stack"></i> Renascimento</a></li>
+          <li><a href="moderno.html"><i class="bi bi-hdd-stack"></i> Arte Moderna</a></li>
+        </ul>
+      </li>
+      <li><a href="Login.html"><i class="bi bi-box-arrow-in-right"></i> Cadastro</a></li>
+      <li><a href="Contato.html"><i class="bi bi-person-lines-fill"></i> Contato</a></li>
+      <li><a href="Sobre.html">Sobre</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="prehistoria">
+      <h2>Arte na Pré-História</h2>
+      <p>
+        A arte pré-histórica inclui pinturas rupestres e esculturas feitas por humanos primitivos.
+        Essas expressões artísticas são consideradas uma forma de comunicação e documentação da vida cotidiana,
+        como a caça e rituais.
+      </p>
+      <div class="image-row">
+      <img src="caverna.jpg" alt="Pintura Rupestre">
+      <img src="rupestre.jpeg" alt="Desenho Rupestre">
+      <img src="baixados.jpg" alt="Desenho Rupestre">
+    </div>
+    </section>
+
+    <section id="renascimento">
+      <h2>Arte no Renascimento</h2>
+      <p>
+        O Renascimento foi um período de grande florescimento cultural e artístico na Europa entre os séculos XIV e XVI.
+        Artistas como Leonardo da Vinci, Michelangelo e Rafael inovaram com técnicas como a perspectiva e o sfumato.
+      </p>
+      <div class="image-row">
+        <img src="Des produits uniques imaginés par des artistes indépendants.jpg" alt="Obra do Renascimento">
+        <img src="arte-renascentista.jpg" alt="Arte Renascentista">
+      </div>
+      <style>
+        /* Container para as imagens */
+        .image-row {
+          display: flex;
+          justify-content: center;
+          gap: 20px;
+          margin-top: 10px;
+          flex-wrap: wrap; /* Torna responsivo, ajustando as imagens em linha */
+        }
+      
+        /* Estilo para as imagens */
+        .image-row img {
+          width: calc(50% - 10px); /* Cada imagem ocupa 50% do container, menos o espaçamento */
+          max-width: 300px; /* Limita a largura máxima */
+          height: auto; /* Mantém as proporções */
+          border-radius: 8px; /* Bordas arredondadas */
+          box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Adiciona uma sombra suave */
+          transition: transform 0.3s ease, box-shadow 0.3s ease; /* Efeitos ao passar o mouse */
+        }
+      
+        /* Efeito ao passar o mouse */
+        .image-row img:hover {
+          transform: scale(1.05); /* Leve aumento */
+          box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2); /* Intensifica a sombra */
+        }
+      
+        /* Responsividade */
+        @media (max-width: 768px) {
+          .image-row img {
+            width: 100%; /* Cada imagem ocupa 100% em telas menores */
+          }
+        }
+      </style>
+      
+    </section>
+
+    <section id="arte-moderna">
+      <h2>Arte Moderna</h2>
+      <p>
+        A Arte Moderna, que começou no final do século XIX, explorou novas formas de expressão e movimentos como o Impressionismo,
+        Cubismo e Surrealismo. Artistas como Van Gogh e Picasso desafiaram as convenções artísticas tradicionais.
+      </p>
+       <div class="image-row">
+       <img src="colorido.jpg" alt="colorido">
+       <img src="Semana-de-Arte-Moderna.jpg" alt="Arte Moderna">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 História da Arte. Todos os direitos reservados.</p>
+    <div>
+      <a href="HistoriadaArte.html">Início</a>
+      <a href="Contato.html">Contato</a>
+      <a href="Sobre.html">Sobre</a>
+    </div>
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+        <i class="bi bi-facebook"></i>
+      </a>
+      <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+        <i class="bi bi-instagram"></i>
+      </a>
+      <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+        <i class="bi bi-twitter"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.querySelector('.menu');
+      menu.classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

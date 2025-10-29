@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renascimento</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="Arte rococó_ características, obras e principais artistas.jpg" type="image/png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Corpo */
+    body {
+   scrollbar-width: thin; /* Firefox */
+   scrollbar-color: #555 #e4e4e4;
+   background-image: url(papeisdeparede.jpg);
+   background-size: cover;
+   background-attachment: fixed;
+   margin: 20PX;
+}
+
+    /* Barra de rolagem personalizada */
+    body::-webkit-scrollbar {
+      width: 10px;
+    }
+
+    body::-webkit-scrollbar-track {
+      background: #e4e4e4;
+    }
+
+    body::-webkit-scrollbar-thumb {
+      background-color: #74244c;
+      border-radius: 5px;
+    }
+
+    /* Cabeçalho */
+    .navbar {
+      background-color: rgba(49, 26, 26, 0.9);
+      color: rgb(53, 35, 35);
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .navbar .logo img {
+      height: 50px;
+      border-radius: 8px;
+    }
+
+    /* Menu Principal */
+  .menu {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+  align-items: center;
+  margin: 0;
+  }
+  
+  .menu li {
+  position: relative;
+  }
+  
+  .menu a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .menu a:hover,
+  .menu a.active {
+  background-color: #74244c;
+  color: #e0a6a6;
+  }
+  
+  /* Dropdown Content */
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgba(49, 26, 26, 0.95);
+    border-radius: 8px;
+    list-style: none;
+    padding: 10px 0;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+  }
+  
+  .dropdown-content a {
+    display: block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  .dropdown-content a:hover {
+    background-color: #74244c;
+  }
+  
+  /* Exibir Dropdown ao Passar o Mouse */
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  /* Responsividade */
+  .menu-toggle {
+    display: none;
+    cursor: pointer;
+  }
+  
+  .menu-toggle i {
+    font-size: 1.5rem;
+    color: rgb(114, 94, 94);
+  }
+  
+  @media (max-width: 768px) {
+    .menu {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      background-color: rgba(49, 26, 26, 0.95);
+      padding: 15px;
+      border-radius: 8px;
+      position: absolute;
+      top: 60px;
+      right: 20px;
+      z-index: 1000;
+    }
+  
+    .menu.active {
+      display: flex;
+    }
+  
+    .dropdown-content {
+      position: static;
+      box-shadow: none;
+      border-radius: 0;
+    }
+  
+    .menu-toggle {
+      display: block;
+    }
+  }
+  /* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropbtn {
+  background: none;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dropbtn:hover {
+  background-color: #74244c;
+  color: #e0a6a6;
+}
+
+/* Dropdown Content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgba(49, 26, 26, 0.95);
+  border-radius: 8px;
+  list-style: none;
+  padding: 10px 0;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px 20px;
+  color: rgb(219, 161, 161);
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.dropdown-content a:hover {
+  background-color: #74244c;
+}
+
+/* Exibir Dropdown ao Passar o Mouse */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Responsividade */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-toggle i {
+  font-size: 1.5rem;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgba(49, 26, 26, 0.95);
+    padding: 15px;
+    border-radius: 8px;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    z-index: 1000;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgba(49, 26, 26, 0.95);
+  border-radius: 8px;
+  list-style: none;
+  padding: 10px 0;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.submenu li a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.submenu li a:hover {
+  background-color: #74244c;
+}
+
+.menu li:hover .submenu {
+  display: block;
+}
+
+/* Botão Toggle */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-toggle i {
+  font-size: 1.5rem;
+  color: white;
+}
+
+/* Responsividade para Telas Menores */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgba(49, 26, 26, 0.95);
+    padding: 15px;
+    border-radius: 8px;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    z-index: 1000;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .submenu {
+    position: static;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+    /* Conteúdo Principal */
+    main {
+      padding: 20px;
+      max-width: 1200px;
+      margin: 20px auto;
+      background-color: rgba(219, 174, 174, 0.9);
+      border-radius: 8px;
+      box-shadow: 0px 4px 8px rgb(8, 0, 0);
+    }
+
+    .content-section {
+      margin-bottom: 40px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .content-section img {
+      max-width: 100%;
+      border-radius: 8px;
+      box-shadow: 0px 4px 8px rgb(2, 0, 0);
+    }
+
+    .image-container {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+      margin-top: 15px;
+    }
+
+    h2, h3 {
+      color: #74244c;
+    }
+
+    a {
+      color: #007BFF;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Botão */
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-top: 20px;
+      background-color: #74244c;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #5a1c3a;
+      transform: scale(1.05);
+    }
+    /* Estilo para a secção Principais Obras */
+.content-section {
+  background-color: #f9f9f9; /* Fundo suave */
+  padding: 20px;
+  border-radius: 8px; /* Bordas arredondadas */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra leve */
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.content-section h3 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #333; /* Cor escura para contraste */
+  text-align: center; /* Centraliza o título */
+  margin-bottom: 15px;
+}
+
+.content-section ul {
+  list-style-type: none; /* Remove os marcadores padrão */
+  padding: 0;
+}
+
+.content-section li {
+  margin-bottom: 10px; /* Espaçamento entre os itens */
+}
+
+.content-section a {
+  text-decoration: none; /* Remove o sublinhado dos links */
+  color: #0066cc; /* Azul claro */
+  font-weight: 500;
+  transition: color 0.3s, text-decoration 0.3s; /* Suaviza transições */
+}
+
+.content-section a:hover,
+.content-section a:focus {
+  color: #004999; /* Azul mais escuro no hover/focus */
+  text-decoration: underline; /* Sublinha ao passar o cursor */
+}
+
+.content-section a:active {
+  color: #002f66; /* Azul ainda mais escuro no clique */
+}
+
+@media (max-width: 600px) {
+  .content-section {
+    padding: 15px;
+  }
+
+  .content-section h3 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Estilização Geral do Rodapé */
+footer {
+  background: linear-gradient(90deg, #333, #555);
+  color: white;
+  padding: 20px 10px;
+  margin-top: 20px;
+  border-top: 3px solid #74244c;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+footer p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+/* Divs no Rodapé */
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.button-container {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.button-container button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  background-color: #74244c;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.button-container button:hover {
+  background-color: #5a1c3a;
+  transform: scale(1.05);
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.footer-links a {
+  color: #50c0e8;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #80d0f0;
+  transform: scale(1.1);
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 1.8rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #50c0e8;
+  transform: scale(1.2);
+}
+    .image-container {
+  display: flex;
+  flex-wrap: wrap; /* Permite que as imagens se ajustem em várias linhas */
+  gap: 20px; /* Espaço entre as imagens */
+  justify-content: center; /* Centraliza as imagens no container */
+  margin-top: 20px;
+}
+
+.image-container img {
+  width: 100%; /* Para torná-las responsivas */
+  max-width: 300px; /* Define um tamanho máximo */
+  border-radius: 8px; /* Bordas arredondadas */
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Sombra suave */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Adiciona animação */
+  object-fit: cover; /* Garante que as imagens preencham o espaço */
+  border: 2px solid #ddd; /* Bordas leves */
+}
+
+.image-container img:hover {
+  transform: scale(1.05); /* Ampliação suave ao passar o mouse */
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3); /* Sombra mais pronunciada */
+  border-color: #74244c; /* Destaca a borda */
+}
+
+  </style>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="Arte&Cia.html">
+        <img src="Captura de tela 2024-12-16 031244.png" alt="Arte & Cia">
+      </a>
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <i class="bi bi-list"></i>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="Arte&Cia.html" class="active"><i class="bi bi-house-heart"></i> Home</a></li>
+        <li><a href="Desenhosfeitos.html"><i class="bi bi-image"></i> Desenhos</a></li>
+        <li>
+          <a href="#"><i class="bi bi-book"></i> História da Arte</a>
+          <ul class="submenu">
+            <li><a href="HistoriadaArte.html">Historia da Arte</a></li>
+            <li><a href="pre-historia.html"><i class="bi bi-calendar2"></i> Pré-História</a></li>
+            <li><a href="renascimento.html"><i class="bi bi-palette"></i> Renascimento</a></li>
+            <li><a href="Mordenismo.html"><i class="bi bi-brush"></i> Arte Moderna</a></li>
+          </ul>
+        </li>
+        <li><a href="Login.html"><i class="bi bi-box-arrow-in-right"></i> Cadastro</a></li>
+        <li><a href="Contato.html"><i class="bi bi-envelope"></i> Contato</a></li>
+        <li><a href="Sobre.html"><i class="bi bi-info-circle"></i> Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+
+ <!-- Secção: Principais Obras -->
+<section id="principais-obras" class="content-section">
+  <h3>Principais Obras</h3>
+  <ul>
+    <li>
+      <a href="#leonardo-da-vinci" aria-label="Saiba mais sobre a obra Mona Lisa de Leonardo da Vinci">
+        Mona Lisa - Leonardo da Vinci
+      </a>
+    </li>
+    <li>
+      <a href="#michelangelo" aria-label="Saiba mais sobre a obra O Teto da Capela Sistina de Michelangelo">
+        O Teto da Capela Sistina - Michelangelo
+      </a>
+    </li>
+    <li>
+      <a href="#rafael" aria-label="Saiba mais sobre a obra Escola de Atenas de Rafael">
+        Escola de Atenas - Rafael
+      </a>
+    </li>
+  </ul>
+</section>
+
+
+  <section id="leonardo-da-vinci" class="content-section">
+    <h3>Leonardo da Vinci</h3>
+    <p>
+      Leonardo da Vinci foi um polímata nascido na Itália em 1452 e falecido em 1519. Destacou-se como cientista, matemático, 
+      engenheiro, inventor, pintor, escultor, arquiteto e muito mais.
+    </p>
+    <div class="image-container">
+      <img src="Leonardo_da_Vinci_046.jpg" alt="Leonardo da Vinci">
+      <img src="monalisa.jpg" alt="Mona Lisa">
+    </div>
+    
+  </section>
+
+  <section id="michelangelo" class="content-section">
+    <h3>Michelangelo</h3>
+    <p>
+      Michelangelo Buonarroti (1475–1564) foi um dos maiores artistas do Renascimento, conhecido por sua genialidade em várias áreas da arte, 
+      incluindo escultura, pintura, arquitetura e poesia.
+    </p>
+    <div class="image-container">
+      <img src="capela.jpg" alt="Capela Sistina">
+      <img src="davi.jpg" alt="Estátua de David">
+      <img src="madonna.jpg" alt="madonna e o menino">
+    </div>
+  </section>
+
+  <section id="rafael" class="content-section">
+    <h3>Rafael</h3>
+    <p>
+      Rafael Sanzio (1483–1520) foi um mestre renascentista conhecido por suas obras cheias de harmonia e beleza. Uma das suas criações mais notáveis é a "Escola de Atenas".
+    </p>
+    <div class="image-container">
+      <img src="escola.jpg" alt="Escola de Atenas">
+      <img src="mestres_rafael.jpg" alt="Mestre">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-content">
+    <p>Obrigado por visitcomoar nosso site!</p>
+    
+    <!-- Botões -->
+    <div class="button-container">
+      <button id="sobre-button" onclick="location.href='Sobre.html'">Sobre Nós</button>
+      <button id="contato-button" onclick="location.href='Contato.html'">Entre em Contato</button>
+    </div>
+    
+    <!-- Links -->
+    <div class="footer-links">
+      <a href="HistoriadaArte.html">Início</a>
+      <a href="pre-historia.html">Pre-Historia</a>
+      <a href="renascimento.html">Renascimento</a>
+      <a href="Contato.html">Contato</a>
+      <a href="Sobre.html">Sobre</a>
+    </div>
+    
+    <!-- Redes Sociais -->
+    <div class="social-icons">
+      <a href="#" target="_blank"><i class="bi bi-facebook"></i></a>
+      <a href="#" target="_blank"><i class="bi bi-twitter"></i></a>
+      <a href="#" target="_blank"><i class="bi bi-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+
+
+  <script>
+    function toggleMenu() {
+      const menu = document.querySelector('.menu');
+      menu.classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

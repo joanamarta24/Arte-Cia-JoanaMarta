@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="Arte rococó_ características, obras e principais artistas.jpg" type="image/png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <title>Arte Pré-Histórica</title>
+  <style>
+    /* Reset Básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Corpo */
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      background-image: url('papeisdeparede.jpg');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      color: #333;
+      padding: 20px;
+    }
+
+    /* Cabeçalho Principal */
+.navbar {
+  background-color: rgba(49, 26, 26, 0.9);
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .logo img {
+  height: 50px;
+  border-radius: 8px;
+}
+
+/* Menu Principal */
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+  align-items: center;
+  margin: 0;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu a:hover,
+.menu a.active {
+  background-color: #74244c;
+  color: #e0a6a6;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropbtn {
+  background: none;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dropbtn:hover {
+  background-color: #74244c;
+  color: #e0a6a6;
+}
+
+/* Dropdown Content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgba(49, 26, 26, 0.95);
+  border-radius: 8px;
+  list-style: none;
+  padding: 10px 0;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.dropdown-content a:hover {
+  background-color: #74244c;
+}
+
+/* Exibir Dropdown ao Passar o Mouse */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Responsividade */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-toggle i {
+  font-size: 1.5rem;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgba(49, 26, 26, 0.95);
+    padding: 15px;
+    border-radius: 8px;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    z-index: 1000;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+
+    /* Dropdown */
+    nav ul li ul {
+      display: none;
+      position: absolute;
+      top: 40px;
+      left: 0;
+      background-color: #5a1f3b;
+      padding: 10px;
+      border-radius: 5px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    nav ul li:hover ul {
+      display: block;
+    }
+
+    nav ul li ul li a {
+      color: white;
+      padding: 8px 15px;
+      display: block;
+    }
+
+    nav ul li ul li a:hover {
+      background-color: #74244c;
+    }
+
+    /* Menu Responsivo */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 30px;
+      height: 25px;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 100%;
+      height: 3px;
+      background-color: white;
+      border-radius: 3px;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        display: none;
+        background-color: #74244c;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        border-radius: 8px;
+        padding: 10px 20px;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+    }
+
+    /* Conteúdo Principal */
+    main {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+      margin-top: 20px;
+    }
+
+    main h2, main h3 {
+      font-family: Verdana, Tahoma, sans-serif;
+      color: #74244c;
+      margin-bottom: 15px;
+    }
+
+    main p {
+      text-align: justify;
+      margin-bottom: 15px;
+    }
+
+    .image-container {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .image-container img {
+      max-width: 300px;
+      border-radius: 8px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    ul {
+  list-style: none; /* Remove marcadores */
+  padding: 0;
+  margin: 0;
+}
+
+ul li {
+  margin-bottom: 15px; /* Espaçamento entre itens */
+  font-size: 1.1rem; /* Tamanho do texto */
+  line-height: 1.5; /* Altura das linhas */
+  display: flex; /* Alinhamento flexível */
+  align-items: center;
+}
+
+ul li::before {
+  content: "🖌️"; /* Ícone decorativo */
+  margin-right: 10px; /* Espaço entre ícone e texto */
+  color: #74244c; /* Cor do ícone */
+  font-size: 1.2rem; /* Tamanho do ícone */
+}
+
+ul li strong {
+  color: #74244c; /* Destaque no título */
+  margin-right: 5px; /* Espaçamento entre título e descrição */
+}
+
+
+    /* Rodapé */
+    footer {
+      background-color: #74244c;
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 30px;
+    }
+
+    footer .social-icons a {
+      color: white;
+      font-size: 1.5rem;
+      margin-right: 15px;
+      transition: color 0.3s;
+    }
+
+    footer .social-icons a:hover {
+      color: #ff99cc;
+    }
+
+    footer p {
+      text-align: center;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="Arte&Cia.html">
+        <img src="Captura de tela 2024-12-16 031244.png" alt="Arte & Cia">
+      </a>
+    </div>
+    <!-- Botão Toggle -->
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <i class="bi bi-list"></i>
+    </div>
+    <!-- Menu de Navegação -->
+    <nav>
+      <ul class="menu">
+        <li><a href="Arte&Cia.html" class="active"><i class="bi bi-house-heart"></i> Home</a></li>
+        <li><a href="Desenhosfeitos.html"><i class="bi bi-image"></i> Desenhos</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropbtn"><i class="bi bi-book"></i> História da Arte</a>
+          <div class="dropdown-content">
+            <a href="HistoriadaArte.html"><i class="bi bi-palette2"></i> Historia da Arte</a>
+            <a href="pre-historia.html"><i class="bi bi-calendar2"></i> Pré-História</a>
+            <a href="renascimento.html"><i class="bi bi-palette"></i> Renascimento</a>
+            <a href="Mordenismo.html"><i class="bi bi-brush"></i> Arte Moderna</a>
+          </div>
+        </li>
+        <li><a href="Login.html"><i class="bi bi-box-arrow-in-right"></i> Cadastro</a></li>
+        <li><a href="Contato.html"><i class="bi bi-envelope"></i> Contato</a></li>
+        <li><a href="Sobre.html"><i class="bi bi-info-circle"></i> Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+
+  <!-- Conteúdo Principal -->
+  <main>
+    <article>
+      <h2>A Arte na Pré-História</h2>
+      <p>A arte pré-histórica representa as primeiras manifestações artísticas da humanidade, sendo um reflexo de suas crenças e do cotidiano.</p>
+      <h3>Características Gerais</h3>
+      <p>A Pré-História foi o período do passado da humanidade que foi do aparecimento do homem à invenção da escrita e que abrange milhões de anos.</p>
+    </article>
+  
+    <article>
+      <h3>Exemplos de Arte Pré-Histórica</h3>
+      <div class="image-container">
+        <img src="Caverna Altamira.jpg" alt="Pinturas de Altamira">
+        <img src="Arte Pré-Histórica.jpg" alt="Vênus de Willendorf">
+        <img src="rupestre.jpg" alt="Arte Rupestre">
+      </div>
+    </article>
+  
+    <article>
+      <h3>Técnicas Artísticas da Pré-História</h3>
+      <p>Os artistas pré-históricos utilizavam materiais naturais, como carvão, argila e pigmentos extraídos de plantas para criar suas obras. Essas técnicas incluem:</p>
+      <ul>
+        <li>
+          <strong>Pintura Rupestre:</strong> 
+          Representa as primeiras manifestações artísticas da humanidade, produzidas nas paredes de cavernas utilizando pigmentos naturais como carvão, argila e minerais. Essas pinturas retratavam cenas do cotidiano, rituais e animais.
+        </li>
+        <li><strong>Esculturas:</strong> Figuras como a "Vênus de Willendorf" esculpidas em pedra ou ossos.</li>
+        <li><strong>Gravuras:</strong> Incisões feitas em rochas e superfícies duras para criar desenhos duradouros.</li>
+      </ul>
+    </article>
+  
+    <!-- Nova Seção: Materiais Utilizados -->
+    <article>
+      <h3>Materiais Utilizados</h3>
+      <p>Os materiais usados pelos artistas pré-históricos eram limitados aos recursos naturais disponíveis em seu ambiente. Entre os principais materiais estavam:</p>
+      <ul>
+        <li><strong>Pigmentos Naturais:</strong> Extraídos de minerais como óxido de ferro (ocre), carvão e argila.</li>
+        <li><strong>Ossos e Pedras:</strong> Utilizados tanto como ferramentas quanto como superfícies para esculpir.</li>
+        <li><strong>Pincéis Primitivos:</strong> Feitos com pelos de animais ou fibras vegetais.</li>
+      </ul>
+    </article>
+  
+    <!-- Nova Seção: Finalidades da Arte Pré-Histórica -->
+    <article>
+      <h3>Finalidades da Arte Pré-Histórica</h3>
+      <p>As manifestações artísticas da Pré-História tinham múltiplas finalidades, muitas das quais eram práticas ou espirituais:</p>
+      <ul>
+        <li><strong>Rituais Espirituais:</strong> Representações de animais e figuras humanas usadas em cerimônias de caça ou adoração.</li>
+        <li><strong>Comunicação:</strong> As gravuras e pinturas podem ter servido como uma forma de registrar eventos ou contar histórias.</li>
+        <li><strong>Decoração:</strong> Embellishment de espaços como cavernas com pinturas e gravuras.</li>
+      </ul>
+    </article>
+  
+    <!-- Nova Seção: Curiosidades -->
+    <article>
+      <h3>Curiosidades sobre a Arte Pré-Histórica</h3>
+      <ul>
+        <li>A caverna de Altamira, na Espanha, foi uma das primeiras a ser reconhecida como um marco da arte pré-histórica.</li>
+        <li>As esculturas de Vênus, como a "Vênus de Willendorf", são símbolos de fertilidade e abundância.</li>
+        <li>Algumas pinturas rupestres têm mais de 30 mil anos.</li>
+      </ul>
+    </article>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="social-icons">
+      <a href="https://facebook.com"><i class="bi bi-facebook"></i></a>
+      <a href="https://instagram.com"><i class="bi bi-instagram"></i></a>
+      <a href="https://twitter.com"><i class="bi bi-twitter"></i></a>
+    </div>
+    <p>&copy; 2024 Arte & Cia. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.querySelector("nav ul");
+      menu.classList.toggle("active");
+    }
+  </script>
+</body>
+</html>

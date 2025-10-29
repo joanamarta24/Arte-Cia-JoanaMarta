@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro</title>
+  <link rel="shortcut icon" href="Arte rococó_ características, obras e principais artistas.jpg" type="image/png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Corpo */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('papeisdeparede.jpg');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      color: #301616;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    /* Cabeçalho */
+    .navbar {
+      background-color: rgba(49, 26, 26, 0.9);
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .navbar .logo img {
+      height: 50px;
+      border-radius: 8px;
+    }
+
+    .menu {
+      display: flex;
+      list-style: none;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .menu a:hover,
+    .menu a.active {
+      background-color: #74244c;
+      color: #e0a6a6;
+    }
+
+    /* Formulário de Cadastro */
+    #signup-form {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      margin: 30px auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      max-width: 400px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    #signup-form:hover {
+      transform: scale(1.02);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+    }
+
+    #signup-form h2 {
+      margin-bottom: 1rem;
+      color: #74244c;
+      font-family: 'Verdana', sans-serif;
+    }
+
+    #signup-form p {
+      margin-bottom: 1.5rem;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    #signup-form label {
+      display: block;
+      text-align: left;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+      color: #333;
+    }
+
+    #signup-form input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: border-color 0.3s ease;
+    }
+
+    #signup-form input:focus {
+      border-color: #74244c;
+      outline: none;
+    }
+
+    #signup-form button {
+      width: 100%;
+      padding: 12px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background-color: #74244c;
+      color: white;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    #signup-form button:hover {
+      background-color: #5a1c3a;
+      transform: scale(1.05);
+    }
+
+    /* Links Extras */
+    .extra-links {
+      margin-top: 20px;
+      text-align: center;
+      padding: 15px;
+      background-color: rgba(243, 189, 189, 0.8);
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .extra-links a {
+      color: #74244c;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease, text-shadow 0.3s ease;
+    }
+
+    .extra-links a:hover {
+      text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Rodapé */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(90deg, #333, #555);
+      color: white;
+      border-top: 3px solid #444;
+      box-shadow: 0px -2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    footer .social-icons a {
+      margin: 0 10px;
+      color: white;
+      font-size: 1.5rem;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    footer .social-icons a:hover {
+      color: #80d0f0;
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="Arte&Cia.html">
+        <img src="Captura de tela 2024-12-16 031244.png" alt="Arte & Cia">
+      </a>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="Arte&Cia.html" class="active">Home</a></li>
+        <li><a href="Desenhosfeitos.html">Desenhos</a></li>
+        <li><a href="Login.html">Cadastro</a></li>
+        <li><a href="Contato.html">Contato</a></li>
+        <li><a href="Sobre.html">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Formulário de Cadastro -->
+  <form id="signup-form">
+    <h2>Cadastro</h2>
+    <p>Preencha os campos abaixo para criar sua conta.</p>
+    <label for="username">Nome:</label>
+    <input type="text" id="username" name="username" placeholder="Digite seu nome" required>
+    <label for="password">Senha:</label>
+    <input type="password" id="password" name="password" placeholder="Crie sua senha" required>
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <!-- Links Extras -->
+  <div class="extra-links">
+    <p>Já tem uma conta? <a href="login.html">Faça login aqui</a>.</p>
+    <p><a href="Arte&Cia.html">Voltar ao início</a></p>
+  </div>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2024 História da Arte. Todos os direitos reservados.</p>
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank"><i class="bi bi-facebook"></i></a>
+      <a href="https://instagram.com" target="_blank"><i class="bi bi-instagram"></i></a>
+      <a href="https://twitter.com" target="_blank"><i class="bi bi-twitter"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("signup-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      if (username && password) {
+        alert("Cadastro realizado com sucesso!");
+        window.location.href = "Arte&Cia.html";
+      } else {
+        alert("Por favor, preencha todos os campos.");
+      }
+    });
+  </script>
+</body>
+</html>
